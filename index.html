@@ -7,7 +7,7 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Phonebook</title>
+    <title>My Phonebook</title>
 
     <link rel="stylesheet" href="css/index.css">
 
@@ -15,37 +15,57 @@
 
 <body>
 
-    <header>
+    <header class="header">
 
-        <h1>📱 My Phonebook</h1>
+        <div class="header-content">
 
-        <p>Manage your contacts easily</p>
+            <h1>📱 My Phonebook</h1>
+
+            <p>Manage your contacts easily</p>
+
+        </div>
 
     </header>
 
 
-    <main>
+    <main class="container">
 
         <!-- Contact Form -->
 
         <section class="contact-form">
 
-            <h2>Add Contact</h2>
+            <h2>Add New Contact</h2>
 
-            <input
-                type="text"
-                id="name"
-                placeholder="Enter name"
-            >
+            <div class="form-group">
 
-            <input
-                type="tel"
-                id="phone"
-                placeholder="Enter phone number"
-            >
+                <label for="name">Name</label>
 
-            <button id="addContact">
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter contact name"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="phone">Phone Number</label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Enter phone number"
+                >
+
+            </div>
+
+
+            <button id="addContact" class="add-btn">
+
                 Add Contact
+
             </button>
 
         </section>
@@ -55,10 +75,12 @@
 
         <section class="search-section">
 
+            <h2>Search Contacts</h2>
+
             <input
                 type="search"
                 id="search"
-                placeholder="Search by name or phone number"
+                placeholder="Search by name or phone number..."
             >
 
         </section>
@@ -68,12 +90,18 @@
 
         <section class="contacts">
 
-            <h2>Contacts</h2>
+            <div class="contacts-header">
+
+                <h2>My Contacts</h2>
+
+                <span id="contactCount">0 Contacts</span>
+
+            </div>
+
 
             <div id="contactList">
 
-                <!-- Contacts will appear here -->
-
+              
             </div>
 
         </section>

@@ -1,9 +1,9 @@
-console.log("Phonebook JavaScript Connected");
+console.log("Phonebook UI connected");
 
 document
     .getElementById("addContact")
     .addEventListener("click", function () {
 
-        alert("JavaScript Connected!");
+        alert("UI is working!");
 
     });
