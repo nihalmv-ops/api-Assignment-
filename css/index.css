@@ -1,0 +1,172 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #f4f7fb;
+
+    min-height: 100vh;
+
+    color: #222;
+
+}
+
+header {
+
+    background: #1769aa;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+}
+
+header h1 {
+
+    margin-bottom: 10px;
+
+}
+
+main {
+
+    width: 90%;
+
+    max-width: 800px;
+
+    margin: 30px auto;
+
+}
+
+.contact-form,
+.search-section,
+.contacts {
+
+    background: white;
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+
+}
+
+.contact-form h2,
+.contacts h2 {
+
+    margin-bottom: 20px;
+
+}
+
+input {
+
+    width: 100%;
+
+    padding: 14px;
+
+    margin-bottom: 15px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+}
+
+button {
+
+    background: #1769aa;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+}
+
+button:hover {
+
+    background: #0d4f82;
+
+}
+
+#contactList {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+}
+
+.contact-card {
+
+    border: 1px solid #ddd;
+
+    padding: 18px;
+
+    border-radius: 10px;
+
+}
+
+.contact-card h3 {
+
+    margin-bottom: 8px;
+
+}
+
+.contact-card p {
+
+    margin-bottom: 5px;
+
+}
+
+@media (max-width: 768px) {
+
+    header {
+
+        padding: 30px 15px;
+
+    }
+
+    main {
+
+        width: 94%;
+
+    }
+
+    .contact-form,
+    .search-section,
+    .contacts {
+
+        padding: 20px;
+
+    }
+
+    button {
+
+        width: 100%;
+
+    }
+
+}
